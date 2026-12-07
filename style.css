@@ -1,3 +1,4 @@
+
 /* =========================
    GENERAL
 ========================= */
@@ -246,38 +247,41 @@ button {
 
 .project-details {
   display: flex;
-  justify-content: space-between;
-  gap: 30px;
+  flex-direction: column;
+  gap: 15px;
   padding: 25px 0;
 }
 
 .description {
-  flex: 1;
+  width: 100%;
   line-height: 1.8;
 }
 
 .description p {
-  margin: 0 0 10px;
+  margin: 0 0 12px;
+  font-size: 17px;
+  color: var(--text);
 }
 
 .description p:last-child {
-  color: var(--muted);
-  font-size: 14px;
+  color: #52665a;
+  font-size: 15px;
+  line-height: 1.9;
+  letter-spacing: 0.3px;
 }
 
 .skills {
   display: flex;
   flex-wrap: wrap;
-  align-content: flex-start;
   gap: 8px;
 }
 
 .skills span {
-  padding: 8px 12px;
+  padding: 8px 14px;
   border-radius: 20px;
   background: #e5efe4;
   color: var(--green-dark);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 700;
 }
 
