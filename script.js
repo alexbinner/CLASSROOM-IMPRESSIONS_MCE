@@ -6,6 +6,16 @@
 const impressions = [
 
   {
+    category: "MINECRAFT & ENGLISH",
+    title: "LOGO",
+    titleJa: "スタート",
+    image: "images/a0.jpg",
+    alt: "START",
+    description: "Let's go!",
+    descriptionJa: "楽しくキッズプログラミング",
+    skills: ["Creativity", "Building", "English"]
+  },
+  {
     category: "CLASSROOM 01 / BUILDING",
     title: "Creative Building",
     titleJa: "自由な建築活動",
@@ -15,7 +25,6 @@ const impressions = [
     descriptionJa: "マインクラフトを使って自由な発想で建築に取り組みます。",
     skills: ["Creativity", "Building", "English"]
   },
-
   {
     category: "CLASSROOM 02 / PROGRAMMING",
     title: "Learning Python",
