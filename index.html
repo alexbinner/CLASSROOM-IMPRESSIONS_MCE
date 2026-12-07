@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta name="description"
+    content="Explore Minecraft Education classroom impressions and learning activities at Advan School.">
+
+  <title>Minecraft Education | 授業風景・教室の様子</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="topbar">
+
+    <a class="brand" href="#" aria-label="Advan School home">
+      <span class="brand-mark">A</span>
+
+      <span>
+        <strong>ADVAN SCHOOL</strong>
+        <small>MINECRAFT EDUCATION</small>
+      </span>
+    </a>
+
+    <div class="topbar-right">
+      <span class="live-dot"></span>
+      <span>授業風景・教室の様子 | CLASSROOM IMPRESSIONS</span>
+    </div>
+
+  </header>
+
+
+  <main class="app">
+
+    <!-- INTRODUCTION -->
+
+    <section class="intro" id="intro">
+
+      <p class="eyebrow">EXPLORE · BUILD · CODE · CREATE</p>
+
+      <h1>
+        マインクラフト教育<br>
+        <span>授業風景・教室の様子</span>
+      </h1>
+
+      <p class="intro-ja">
+        MINECRAFT CLASSROOM IMPRESSIONS
+      </p>
+
+      <p class="intro-copy">
+        想像して、つくって、プログラミングしよう。
+      </p>
+
+      <button class="start-button" id="startButton">
+        授業風景を見る <span aria-hidden="true">→</span>
+      </button>
+
+    </section>
+
+
+    <!-- DYNAMIC GALLERY -->
+
+    <section class="gallery hidden" id="gallery"
+      aria-label="Classroom impressions">
+
+      <div class="gallery-heading" id="galleryHeading"></div>
+
+      <div id="galleryContent"></div>
+
+      <div class="controls">
+
+        <button class="nav-button" id="prevButton"
+          aria-label="Previous impression">
+          <span aria-hidden="true">←</span>
+          <span class="button-label">Previous</span>
+        </button>
+
+        <div class="progress-area">
+
+          <div class="progress-track">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+
+          <div class="dots" id="dots"
+            aria-label="Choose an impression">
+          </div>
+
+        </div>
+
+        <button class="nav-button next" id="nextButton"
+          aria-label="Next impression">
+          <span class="button-label">Next</span>
+          <span aria-hidden="true">→</span>
+        </button>
+
+      </div>
+
+      <p class="keyboard-hint">
+        <kbd>←</kbd> <kbd>→</kbd>
+        Use your keyboard to browse / キーボードの左右キーで移動
+      </p>
+
+      <button class="back-link" id="backButton">
+        ← Back to introduction / はじめに戻る
+      </button>
+
+    </section>
+
+  </main>
+
+
+  <footer class="footer">
+
+    <span>ADVAN SCHOOL</span>
+
+    <span>大切な人に、心から勧められるスクールを。</span>
+
+    <span class="footer-note">
+      CLASSROOM IMPRESSIONS
+    </span>
+
+  </footer>
+
+
+  <script src="script.js"></script>
+
+</body>
+</html>
